@@ -1,162 +1,218 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Akash</title>
-    <link rel="stylesheet" href="./Style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akash — .NET full-stack for business applications</title>
+  <meta name="description" content="Akash builds business applications: an ASP.NET Core API, the MySQL data behind it, and a screen people can use. Public code you can open.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Outfit:wght@500;600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/site.css" rel="stylesheet">
 </head>
 <body>
-    <header>
-        <div class="head">
-            <nav>
-                <ul class="menu">
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
-            </nav>
-        </div>
-        
-    </header>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"></div>
 
+  <header class="site-nav navbar navbar-expand-lg sticky-top">
+    <div class="container-xl">
+      <a class="navbar-brand" href="#top">Akash</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav" aria-controls="nav" aria-expanded="false" aria-label="Open menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <nav id="nav" class="collapse navbar-collapse">
+        <ul class="navbar-nav ms-lg-auto align-items-lg-center">
+          <li class="nav-item"><a class="nav-link" href="#services" data-section="services">Work</a></li>
+          <li class="nav-item"><a class="nav-link" href="#work" data-section="work">Code</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://www.linkedin.com/in/akash-c-41a19b215/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://github.com/kash23" target="_blank" rel="noopener">GitHub</a></li>
+          <li class="nav-item ms-lg-2"><a class="hire" href="#contact" data-section="contact">Start a project</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-    <section id="home">
-        <div class="Profile">
-            <div class="content">
-                <p class="title">Hi, my name is </p>
-                <p class="name">Akash</p>
-                <p class="title">I'm eager to learn new technologies and ready to 
-                   adapt to any kind of work environment in IT industry   </p>    
+  <main id="content">
+    <section id="top" class="hero">
+      <div class="container-xl">
+        <div class="row g-4 g-lg-5 align-items-start">
+          <div class="col-lg-7 reveal">
+            <p class="eyebrow">.NET full-stack</p>
+            <h1>Business applications, from the database to the screen.</h1>
+            <p class="lede">An ASP.NET Core API, the MySQL data behind it, and an interface someone can use. The repositories are public.</p>
+            <p class="job">Full-stack .NET at Bandi Informatics, for Horizon Health Care. I built appointment booking on the patient portal: live slots and history, in .NET MAUI and ASP.NET MVC. Scheduling errors fell 25%.</p>
+            <div class="cta-row">
+              <a class="hire" href="#contact">Start a project</a>
+              <a class="text-link" href="#work">See the code</a>
             </div>
-            <div>
-                <img class="profie-img" src="./Style/akash.jpg" alt="Can't load img">                    
-            </div>
+          </div>
+          <div class="col-lg-5 reveal" style="--d: 80ms">
+            <aside class="snapshot" aria-label="At a glance">
+              <img id="portrait" class="snapshot-photo" alt="" hidden>
+              <dl>
+                <div>
+                  <dt>Role</dt>
+                  <dd>.NET full-stack engineer</dd>
+                </div>
+                <div>
+                  <dt>Builds</dt>
+                  <dd>APIs, data, and the screen</dd>
+                </div>
+                <div>
+                  <dt>Stack</dt>
+                  <dd>C#, ASP.NET Core, Entity Framework, MySQL, JavaScript</dd>
+                </div>
+                <div>
+                  <dt>Also</dt>
+                  <dd>Semantic Kernel, React, HTML, CSS, Python, C++</dd>
+                </div>
+                <div>
+                  <dt>Studies</dt>
+                  <dd>Master of Computer Applications, SRM Institute of Science and Technology</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
         </div>
-        
-        
+      </div>
     </section>
 
-    <sidebar>
-        <div class="sidebar">
-            <div class="icon"> <a class="link" href="https://www.linkedin.com/in/akash-c-41a19b215/" target="blank">
-                               Linkedln</a><img class="in-img" src ="./Style/in.png" alt="error"></div>
-            <div class="icon1"><a class="link" href="./Style/Akash_C_Dotnet_Fullstack_Developer (2).pdf (1).pdf" target="_blank">Resume</a> <img class="in-img1" src="./Style/Re.jpg" alt="error"></div>
-            <div class="icon2"><a class="link" href="https://github.com/kash23" target="__blank"> Git Hub</a> <img class="in-img1" src="./Style/github.png" alt="error"></div>
-
+    <section id="services">
+      <div class="container-xl">
+        <p class="section-label reveal">What you can hire</p>
+        <div class="row g-4 g-xl-5">
+          <div class="col-md-4 reveal" style="--d: 0ms">
+            <article class="offer">
+              <p class="index">01</p>
+              <h2>A business API</h2>
+              <p>Records, a MySQL database, repositories and services, and Swagger so another developer can call it.</p>
+              <a href="#api">Workout API</a>
+            </article>
+          </div>
+          <div class="col-md-4 reveal" style="--d: 70ms">
+            <article class="offer">
+              <p class="index">02</p>
+              <h2>Answers from files</h2>
+              <p>A C# assistant that ranks passages from documents you provide and answers from that text.</p>
+              <a href="#docs">Document coach</a>
+            </article>
+          </div>
+          <div class="col-md-4 reveal" style="--d: 140ms">
+            <article class="offer">
+              <p class="index">03</p>
+              <h2>A screen people use</h2>
+              <p>HTML, CSS, and JavaScript. Start a run in the browser and the distance is still there after refresh.</p>
+              <a href="tracker/index.html">Open KM Tracker</a>
+            </article>
+          </div>
         </div>
-    </sidebar>
-
-
-
-
-    <section id="about">
-        <div class="about">
-            <h1>About</h1>
-            <div class="self">    
-                <p class="text-about">I aspire to pursue a career as a proficient full-stack developer in the future.
-                    By setting my sights on becoming a full-stack developer, I aim to acquire a comprehensive skill 
-                    set that encompasses both front-end and back-end development. This will enable me to create and deliver innovative, robust, and user-friendly web applications. </p>
-            </div>
-            <div class="education">
-                
-                <div>
-                    <h1>College</h1>
-                    <div class="text-align">
-                        <p>SRM Institute of Science and Technology</p>
-                        <p>Guru Nanak College of Arts and Science </p>
-                    </div>
-                </div>
-                <div>
-                    <h1>Course</h1>
-                    <div class="text-align">
-                        <p>Master of Computer Applications</p>
-                        <p>Bachelor of Computer Science</p>
-                    </div>
-                </div>
-                <div>
-                    <h1>Percentage</h1>
-                        <p>83%</p>
-                        <p>84%</p>
-                    
-                </div>
-            </div>
-        </div>
-        
+      </div>
     </section>
 
-      
+    <section id="work">
+      <div class="container-xl">
+        <p class="section-label reveal">Code you can open</p>
 
-    <section id="skills">
-            <div class="work">
-                <h1>Expertise</h1>
-            </div>
-            
-            <div class="skill-container">    
-                <div class="skill-box">
-                    <img class="img-skill" src="./Style/html.png" alt="error">
-                    <p>HTML</p>
-                </div>
-                <div class="skill-box">
-                    <img class="img-skill" src="./Style/css.png" alt="error">
-                    <p>CSS</p>  
-                </div>
-                <div class="skill-box">
-                    <img class="img-skill" src="./Style/javascript.png" alt="error">
-                    <p>JAVASCRIPT</p>
-                </div>
-            </div>
-            <div class="skill-container">
-                <div class="skill-box">
-                    <img class="img-skill" src="./Style/react.png" alt="error">
-                    <p>REACT</p>
-                </div>
-                <div class="skill-box">
-                    <img class="img-skill" src="./Style/python.png" alt="error">
-                    <p>PYTHON</p>  
-                </div>
-                <div class="skill-box">
-                    <img class="img-skill1" src="./Style/c++.png" alt="error">
-                    <p>C++</p>  
-                </div>
-            </div>
-        
+        <article id="api" class="proof reveal">
+          <div>
+            <h2>Workout API</h2>
+            <p>Users and workouts in ASP.NET Core. Entity Framework on MySQL. A repository and a service for each area. Swagger on the endpoints.</p>
+          </div>
+          <p class="proof-stack">C# · ASP.NET Core · MySQL</p>
+          <a class="text-link" href="https://github.com/kash23/CRUD01" target="_blank" rel="noopener">Repository</a>
+        </article>
+
+        <article id="docs" class="proof reveal" style="--d: 60ms">
+          <div>
+            <h2>Document coach</h2>
+            <p>Passages ranked with TF-IDF. The answer stays inside those passages. A sentence can be saved as a training log. Mini Q&amp;A does this for one file.</p>
+            <dl class="decision">
+              <div>
+                <dt>Problem</dt>
+                <dd>The coach has to answer from a folder of notes, and a normal sentence has to become a saved log.</dd>
+              </div>
+              <div>
+                <dt>Choice</dt>
+                <dd>Rank the passages with TF-IDF and let the model answer only from the top ones.</dd>
+              </div>
+              <div>
+                <dt>Other option</dt>
+                <dd>Keyword overlap, which Mini Q&amp;A uses, or sending the whole folder on every question.</dd>
+              </div>
+              <div>
+                <dt>What breaks</dt>
+                <dd>A weak ranking returns the wrong notes, so the answer misses a fact that was in the file.</dd>
+              </div>
+            </dl>
+          </div>
+          <p class="proof-stack">C# · Semantic Kernel</p>
+          <div class="proof-actions">
+            <a class="text-link" href="https://github.com/kash23/RAG-AITrainer" target="_blank" rel="noopener">Repository</a>
+            <a class="text-link quiet" href="https://github.com/kash23/MiniQnAAgent" target="_blank" rel="noopener">Mini Q&amp;A</a>
+          </div>
+        </article>
+
+        <article id="screen" class="proof reveal" style="--d: 60ms">
+          <div>
+            <h2>KM Tracker</h2>
+            <p>Start a run, end it, reset it. Distance, pace, and splits stay on the device. Light theme and dark theme.</p>
+          </div>
+          <p class="proof-stack">HTML · CSS · JavaScript</p>
+          <div class="proof-actions">
+            <a class="hire" href="tracker/index.html">Open the app</a>
+            <a class="text-link" href="https://github.com/kash23/tracker" target="_blank" rel="noopener">Repository</a>
+          </div>
+        </article>
+      </div>
     </section>
 
     <section id="contact">
-        <div class="info">
-            <h1>Contact</h1>
-            <form id="contact-form" action="send_email.php" method="POST">
-                <div class="form-group">
-                    <label for="name">Name:</label>
-                    <input type="text" id="name" name="name" required>
-                </div>
-                <div class="form-group">
-                    <label for="email">Email:</label>
-                    <input type="email" id="email" name="email" required>
-                </div>
-                <div class="form-group">
-                    <label for="message">Message:</label>
-                    <textarea id="message" name="message" required></textarea>
-                </div>
-                <button type="submit">Send Message</button>
+      <div class="container-xl">
+        <div class="row g-4 g-lg-5">
+          <div class="col-lg-5 reveal">
+            <p class="section-label">Start</p>
+            <h2>Tell me what you need built.</h2>
+            <p class="lede">The workflow, who uses it, and whether you need the API, the screen, or both.</p>
+            <ul class="plain-links">
+              <li><a href="mailto:akash.akey00@gmail.com">akash.akey00@gmail.com</a></li>
+              <li><a href="https://www.linkedin.com/in/akash-c-41a19b215/" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com/kash23" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="resume.html">Resume</a></li>
+            </ul>
+            <p class="fine">Bachelor of Computer Science, Guru Nanak College of Arts and Science.</p>
+          </div>
+          <div class="col-lg-7 reveal" style="--d: 80ms">
+            <form id="contact-form" novalidate>
+              <div class="mb-3">
+                <label for="name">Name</label>
+                <input id="name" name="name" class="form-control" type="text" autocomplete="name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email">Email</label>
+                <input id="email" name="email" class="form-control" type="email" autocomplete="email" required>
+              </div>
+              <div class="mb-4">
+                <label for="message">What should be built</label>
+                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+              </div>
+              <button class="hire" type="submit">Start a project</button>
+              <p id="form-status" class="form-status" role="status"></p>
             </form>
+          </div>
         </div>
-        
+      </div>
     </section>
+  </main>
 
-    <footer>
-        <p class="footer">&copy; 2023 My Portfolio. All rights reserved.</p>
-    </footer>
+  <footer class="site-footer">
+    <div class="container-xl">
+      <p>© <span id="year">2026</span> Akash</p>
+    </div>
+  </footer>
 
-    <script src="./script.js"></script>
-
-    
-
-    
-    
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/site.js"></script>
 </body>
 </html>
-
-
